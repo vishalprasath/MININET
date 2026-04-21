@@ -1,8 +1,8 @@
 # Static Routing using SDN Controller
 
-**Name:** Tanmay T A
+**Name:** Vishal Prasath
 
-**SRN:** PES1UG24CS492
+**SRN:** PES1UG24CS536
 
 **Class:** CSE, Sem 4, I Sec
 
